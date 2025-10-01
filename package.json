@@ -1,0 +1,19 @@
+{
+  "name": "cracking-the-code-interview-questions-and-answers",
+  "version": "1.0.0",
+  "description": "This is a repository where I'm gonna solve some questions from that book and share with the community.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krlosflip22/cracking-the-code-interview-questions-and-answers.git"
+  },
+  "author": "Carlos Felipe Rojas",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/krlosflip22/cracking-the-code-interview-questions-and-answers/issues"
+  },
+  "homepage": "https://github.com/krlosflip22/cracking-the-code-interview-questions-and-answers#readme"
+}
